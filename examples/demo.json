@@ -1,0 +1,17 @@
+{
+  "balances": [
+    {
+      "invoice": "x",
+      "currency": "EUR",
+      "balance": 100
+    }
+  ],
+  "credits": [
+    {
+      "invoice": "x",
+      "currency": "EUR",
+      "credit": "a",
+      "amount": 101
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Repérer un montant avoir qui dépasse le solde de référence', 'en': 'Find credit amounts exceeding the reference balance', 'es': 'Detectar abonos que superan el saldo de referencia'}

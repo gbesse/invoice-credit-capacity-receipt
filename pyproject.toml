@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-credit-capacity-receipt"
+version = "0.1.0a1"
+description = "FR: Repérer un montant avoir qui dépasse le solde de référence | EN: Find credit amounts exceeding the reference balance | ES: Detectar abonos que superan el saldo de referencia"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+invoice-credit-capacity-receipt = "invoice_credit_capacity_receipt.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["invoice_credit_capacity_receipt*"]
